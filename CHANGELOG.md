@@ -34,6 +34,9 @@
 ### 🐛 Fixes
 - **📺 Player channel list: a programme that ends is replaced by the next one**
 - **🎬 Stalker films play on portals that need the film's file first, and say so when a film cannot open (ahXN00/OwnTV#390)**
+- **🎞️ Stalker films and episodes play on portals that list their files by storage address (ahXN00/OwnTV#397)** (community PR ahXN00/OwnTV_Core#98 by @imom39a)
+- **🎯 Stalker films no longer play another title on some portals, and open faster there**
+- **⏳ Stalker: a film or episode opened while the playlist is still loading is no longer refused (ahXN00/OwnTV#398)** (community PR ahXN00/OwnTV_Core#99 by @imom39a)
 - **🔄 Local sync: synced episodes and films show in Keep watching straight away (ahXN00/OwnTV#394)**
 - **🌐 Update check asks again when GitHub briefly fails**
 - **🔒 A Merge restore or a sync with the TV no longer removes a category lock**
