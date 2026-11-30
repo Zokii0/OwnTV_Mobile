@@ -1212,6 +1212,8 @@ class LiveTuner(
     }
 
     private suspend fun recordHistory(profileId: Long, channelId: Long) {
+        // Settings › Profiles › the profile › Save watch history. Off: the channel stays out of History.
+        if (!runCatching { settings.historyEnabled(profileId).first() }.getOrDefault(true)) return
         runCatching {
             withContext(Dispatchers.IO) {
                 historyDao.record(
